@@ -6,5 +6,4 @@ console.log("helo")
 function displayDate()
 {
     document.getElementById("demo").innerHTML=Date();
-
 }

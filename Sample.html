@@ -1,0 +1,25 @@
+<html>
+<head>
+
+</head>
+<body>
+
+<button id="ClickButton">CLICK ME</button>
+<div>
+
+    <input id="box1">Enter Text</input>
+</div>
+
+<p id="demo"> This is static text message</p>
+<p id="demo2"> Hello </p>
+</body>
+<script>
+document.getElementById("demo").innerHTML="VINAYAK"
+document.getElementById("demo2").innerHTML="GEETHU"
+document.getElementById("ClickButton").onclick=displayDate;
+function displayDate()
+{
+    document.getElementById("demo").innerHTML=Date();
+}
+</script>
+</html>

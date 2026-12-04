@@ -7,3 +7,5 @@ function displayDate()
 {
     document.getElementById("demo").innerHTML=Date();
 }
+
+document.createTextNode("VINUPM")

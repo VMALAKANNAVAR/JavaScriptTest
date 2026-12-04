@@ -1,0 +1,55 @@
+<html>
+<head>
+    <h1 id="head">"DIGITAL CLICK"</h1>
+</head>
+<body>
+<h1 id="head1">"WELCOME"</h1>
+<h2 id="head2">COME</h2>
+</body>
+<script>
+
+    function showTime()
+    {
+       let Dat=new Date();
+       let h=Dat.getHours();
+       let m=Dat.getMinutes();
+       let s=Dat.getSeconds();
+        if(h>12)
+            h=h-12;
+       let time =h+":"+m+":"+s;
+
+
+       document.getElementById("head1").innerHTML=time;
+       setTimeout(showTime,1000);
+       setInterval(showTime,5000);
+    }
+
+    showTime();
+</script>
+
+<script>
+
+    class A {
+        test() {
+            let obj = {
+                name: "VINU",
+                Lname: "PM",
+                PHNUM: 9741705097,
+                Sal: 3000000,
+                bonous:function ()
+                {
+                    return (this.Sal*30)/100
+                }
+            }
+            console.log(obj.bonous())
+            document.getElementById("head").innerHTML="Bonous is"+obj.bonous();
+        }
+    }
+
+    let a1=new A();
+    a1.test()
+</script>
+<script src="StaticKeyWord.js">
+
+</script>
+</html>
